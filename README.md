@@ -3,7 +3,9 @@
 
 # Global-to-Local Hierarchical Representation Learning for Maritime Vessel Re-Identification
 
-The repository contains the *official* pytorch implementations for the  "Global-to-Local Hierarchical Representation Learning for Maritime Vessel Re-Identification", published in *IEEE Transactions on Image Processing (TIP)*.
+This repository contains the **official PyTorch implementation** of "Global-to-Local Hierarchical Representation Learning for Maritime Vessel Re-Identification", published in **IEEE Transactions on Image Processing (TIP)**.
+
+If you find our work useful, please consider giving this repository a star ⭐.
 
 
 ## Pipeline
